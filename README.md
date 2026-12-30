@@ -65,6 +65,8 @@ I focus on building practical solutions in **Data Science**, **Machine Learning*
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Apichaikraiplong&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apichaikraiplong&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Apichaikraiplong&theme=tokyonight" alt="GitHub Stats" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Apichaikraiplong&theme=tokyonight" alt="Repos per Language" />
+  <br />
+  <img height="165" src="https://streak-stats.demolab.com?user=Apichaikraiplong&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
