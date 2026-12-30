@@ -1,72 +1,93 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0EA5E9&height=180&section=header&text=Apichai%20Kraiplong&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20%7C%20Data%20Science%20%E2%80%A2%20Machine%20Learning%20%E2%80%A2%20NLP&descAlignY=62&descSize=16" alt="Apichai Kraiplong Header" />
+<img src="./assets/vine-divider.svg" width="540" alt="Botanical Divider" />
 
-[![Portfolio](https://img.shields.io/badge/Live_Portfolio-apichaikraiplong.github.io-0EA5E9?style=for-the-badge&logo=githubpages&logoColor=white)](https://apichaikraiplong.github.io/)
-[![3D Bar Portfolio](https://img.shields.io/badge/3D_Interactive_CV-Explore-1E293B?style=for-the-badge&logo=threedotjs&logoColor=white)](https://apichaikraiplong.github.io/bar-portfolio/index.html)
-[![Email](https://img.shields.io/badge/Email-Apichai.kra%40ku.th-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Apichai.kra@ku.th)
+<br />
 
+<img src="./assets/anime-banner.svg" width="100%" alt="Peaceful Anime Sky Banner" />
+
+<br />
+
+**On a quiet journey of learning, data, and thoughtful creation...**
+
+</div>
+
+<br />
+
+### Sawasdee 🙏
+
+<img align="right" width="205" src="./assets/earth.svg" alt="Minimalist Earth" />
+
+I'm **[Apichai Kraiplong](https://apichaikraiplong.github.io/)** (อภิชัย ไกรปล้อง), a **Computer Science** student at **Kasetsart University (Kamphaeng Saen Campus)**, Thailand 🇹🇭
+
+I enjoy turning curiosity into clean, meaningful software — from understanding data and human language with machine learning to crafting calm, interactive 3D worlds on the web.
+
+I am especially passionate about:
+
+- **Data Science & Machine Learning** 📊
+- **Natural Language Processing (NLP)** 💬
+- **Python, Java & Clean Software Design** 🧩
+- **Interactive 3D & Computer Graphics** 🎨
+
+<br clear="both" />
+
+---
+
+### Present Status 🌿
+
+<img align="right" width="215" src="./assets/island.svg" alt="Floating Nature Island" />
+
+- 🌱 Exploring **Data Science**, **Machine Learning**, and **NLP** with Python, PyTorch, Scikit-learn, Pandas & NumPy
+- 🎨 Building interactive 3D scenes & PBR shaders on **[my live portfolio](https://apichaikraiplong.github.io/bar-portfolio/index.html)**
+- 📚 Studying **Computer Science** at the Faculty of Liberal Arts and Sciences, Kasetsart University
+- 💻 Practicing clean architecture, OOP, and Design Patterns in Java & C++
+- ✉️ Always open to connecting — reach me at **[Apichai.kra@ku.th](mailto:Apichai.kra@ku.th)**
+
+<br clear="both" />
+
+---
+
+### GitHub Activity ✨
+
+<div align="center">
+  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Apichaikraiplong&theme=tokyonight" alt="GitHub Stats" />
+  <img height="168" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Apichaikraiplong&theme=tokyonight" alt="Repos per Language" />
+  <br />
+  <img height="158" src="https://streak-stats.demolab.com?user=Apichaikraiplong&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
 
 ---
 
-## About Me
+### Skills 🌱
 
-Hi, I'm **Apichai Kraiplong (อภิชัย ไกรปล้อง)** — a **Computer Science** student at **Kasetsart University (Kamphaeng Saen Campus)**, Faculty of Liberal Arts and Sciences.
+<details>
+<summary>Show Skills</summary>
 
-I focus on building practical solutions in **Data Science**, **Machine Learning**, and **Natural Language Processing (NLP)** with Python, alongside strong software engineering foundations in Java OOP/Design Patterns and interactive **3D Web Graphics (WebGL / Three.js)**.
+<br />
 
-- **Education:** B.S. in Computer Science, Kasetsart University (Kamphaeng Saen Campus)
-- **Focus Areas:** Data Science · Machine Learning · NLP · Software Engineering · 3D Web Graphics
-- **Portfolio:** [apichaikraiplong.github.io](https://apichaikraiplong.github.io/)
-- **Contact:** [Apichai.kra@ku.th](mailto:Apichai.kra@ku.th)
+- **Data Science, ML & NLP:** `Python` · `Data Science` · `Machine Learning` · `NLP` · `PyTorch` · `Scikit-learn` · `Pandas` · `NumPy` · `Jupyter` · `SQL`
+- **Programming Languages:** `Python` · `Java` · `C++` · `C`
+- **3D Graphics & Creative:** `WebGL` · `Three.js` · `Blender` · `Graphic Design`
+- **Tools:** `Git` · `GitHub Pages`
 
----
-
-## Tech Stack & Interests
-
-### Data Science, Machine Learning & NLP
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-0F766E?style=for-the-badge&logo=huggingface&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-### 3D Graphics, Web & Tools
-![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Graphic Design](https://img.shields.io/badge/Graphic_Design-FF6F61?style=flat-square&logo=adobe&logoColor=white)
+</details>
 
 ---
 
-## Featured Projects
+### Selected Projects 🍃
 
-| Project | Description | Tech | Link |
-| :--- | :--- | :--- | :---: |
-| **3D Interactive Portfolio & WebGL Lab** | Interactive 3D Classic Bar portfolio, PBR Robot Viewer, and WebGL/Canvas experiments | `WebGL` `Three.js` `Blender` | [Repo](https://github.com/Apichaikraiplong/Apichaikraiplong.github.io) · [Live](https://apichaikraiplong.github.io/bar-portfolio/index.html) |
-| **Design Patterns Order System** | E-Commerce order processing implementing Strategy, Factory Method, Decorator & Observer patterns | `Java` `OOP` `Design Patterns` | [Repo](https://github.com/Apichaikraiplong/Designpattern) |
-| **Generics & Functional Refactoring** | Generic `Pair<K,V>` container and Java Stream API product analytics refactoring | `Java` `Generics` `Streams` | [Repo](https://github.com/Apichaikraiplong/Generics-and-Functional-Refactoring) |
-| **Java Concurrency Lab** | Multi-threaded `BankAccount` simulation exploring synchronization and thread safety | `Java` `Concurrency` | [Repo](https://github.com/Apichaikraiplong/Concurrency) |
-| **E-Commerce & Exception Handling** | Modular shopping cart with custom exceptions and discount strategy architecture | `Java` `OOP` `Exceptions` | [Repo](https://github.com/Apichaikraiplong/Exception) |
+| Project | About | Link |
+| :--- | :--- | :---: |
+| **3D Interactive Portfolio & WebGL Lab** | Classic Bar 3D portfolio, PBR Robot Viewer, and WebGL/Canvas demos | [Repo](https://github.com/Apichaikraiplong/Apichaikraiplong.github.io) · [Live](https://apichaikraiplong.github.io/bar-portfolio/index.html) |
+| **Design Patterns Order System** | E-Commerce order system using Strategy, Factory Method, Decorator & Observer | [Repo](https://github.com/Apichaikraiplong/Designpattern) |
+| **Generics & Functional Refactoring** | Generic `Pair<K, V>` and Java Stream API product analytics | [Repo](https://github.com/Apichaikraiplong/Generics-and-Functional-Refactoring) |
+| **Java Concurrency Lab** | Multi-threaded `BankAccount` simulation for thread safety | [Repo](https://github.com/Apichaikraiplong/Concurrency) |
+| **E-Commerce & Custom Exceptions** | Shopping cart with custom exception hierarchy & discount strategies | [Repo](https://github.com/Apichaikraiplong/Exception) |
 
----
-
-## GitHub Activity
+<br />
 
 <div align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Apichaikraiplong&theme=tokyonight" alt="GitHub Stats" />
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Apichaikraiplong&theme=tokyonight" alt="Repos per Language" />
-  <br />
-  <img height="165" src="https://streak-stats.demolab.com?user=Apichaikraiplong&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+
+[Portfolio](https://apichaikraiplong.github.io/) · [3D Bar CV](https://apichaikraiplong.github.io/bar-portfolio/index.html) · [Email](mailto:Apichai.kra@ku.th)
+
 </div>
