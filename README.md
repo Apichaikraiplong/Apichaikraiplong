@@ -4,7 +4,7 @@
 
 <br />
 
-<img src="./assets/anime-banner.svg" width="100%" alt="Peaceful Anime Sky Banner" />
+<img src="./assets/banner.png" width="100%" alt="Golden Retriever in Alpine Valley Banner" />
 
 <br />
 
