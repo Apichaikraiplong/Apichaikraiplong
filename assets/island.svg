@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 230" width="240" height="230" fill="none">
+  <defs>
+    <linearGradient id="grassTop" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#86EFAC"/>
+      <stop offset="55%" stop-color="#4ADE80"/>
+      <stop offset="100%" stop-color="#22C55E"/>
+    </linearGradient>
+    <linearGradient id="soilLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5A3C"/>
+      <stop offset="100%" stop-color="#5C3A21"/>
+    </linearGradient>
+    <linearGradient id="soilRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#6B442A"/>
+      <stop offset="100%" stop-color="#452A17"/>
+    </linearGradient>
+    <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="45%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#15803D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floating trailing roots beneath island -->
+  <path d="M 85 182 C 83 196, 88 206, 85 218" stroke="#8B5A3C" stroke-width="2" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 118 194 C 115 208, 122 214, 119 224" stroke="#6B442A" stroke-width="2.2" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 152 180 C 154 192, 149 202, 152 212" stroke="#8B5A3C" stroke-width="1.8" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 102 188 C 99 198, 102 204, 98 212" stroke="#A16207" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Isometric earth/soil underside -->
+  <polygon points="34,148 120,188 120,202 42,162" fill="url(#soilLeft)"/>
+  <polygon points="206,148 120,188 120,202 198,162" fill="url(#soilRight)"/>
+
+  <!-- Isometric grassy island top -->
+  <polygon points="120,108 206,148 120,188 34,148" fill="url(#grassTop)"/>
+  <polygon points="120,108 206,148 120,188 34,148" stroke="#BBF7D0" stroke-opacity="0.45" stroke-width="1.2"/>
+
+  <!-- Soft ground shadows -->
+  <ellipse cx="90" cy="144" rx="28" ry="12" fill="#166534" opacity="0.32"/>
+  <ellipse cx="146" cy="148" rx="16" ry="7" fill="#166534" opacity="0.28"/>
+
+  <!-- Cozy tree trunk -->
+  <path d="M 84 144 C 85 126, 86 108, 84 92 L 96 92 C 94 110, 95 126, 98 144 Z" fill="#78492A"/>
+  <path d="M 86 108 C 78 102, 74 96, 70 90" stroke="#78492A" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 94 104 C 102 98, 108 93, 112 88" stroke="#78492A" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Lush Ghibli tree canopy -->
+  <circle cx="90" cy="72" r="32" fill="#166534"/>
+  <circle cx="68" cy="82" r="24" fill="#15803D"/>
+  <circle cx="112" cy="82" r="23" fill="#15803D"/>
+  <circle cx="88" cy="64" r="28" fill="url(#leafLight)"/>
+  <circle cx="70" cy="74" r="20" fill="url(#leafLight)"/>
+  <circle cx="108" cy="74" r="19" fill="#34D399"/>
+  <circle cx="84" cy="52" r="14" fill="#BBF7D0" opacity="0.65"/>
+
+  <!-- Calm little deer standing beside the tree -->
+  <g transform="translate(132, 110)">
+    <!-- Legs -->
+    <line x1="7" y1="24" x2="6" y2="38" stroke="#92542D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="12" y1="24" x2="12" y2="38" stroke="#784020" stroke-width="2.2" stroke-linecap="round"/>
+    <line x1="21" y1="24" x2="21" y2="38" stroke="#92542D" stroke-width="2.4" stroke-linecap="round"/>
+    <line x1="25" y1="24" x2="26" y2="37" stroke="#784020" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Body -->
+    <ellipse cx="16" cy="21" rx="12" ry="7" fill="#C48251"/>
+    <!-- Tail -->
+    <circle cx="28" cy="19" r="2.5" fill="#FDE68A"/>
+    <!-- Neck & Head -->
+    <path d="M 7 19 L 4 8 L 9 7 L 12 18 Z" fill="#C48251"/>
+    <ellipse cx="4" cy="7" rx="5.5" ry="3.8" fill="#D49566"/>
+    <!-- Ears -->
+    <ellipse cx="7" cy="3" rx="2.2" ry="3.5" transform="rotate(20 7 3)" fill="#C48251"/>
+    <!-- Small delicate antlers -->
+    <path d="M 4 3 L 2 -4 M 2 -1 L -1 -3 M 6 3 L 8 -4 M 8 -1 L 11 -3" stroke="#E5C19B" stroke-width="1.3" stroke-linecap="round"/>
+    <!-- Soft fawn spots -->
+    <circle cx="15" cy="19" r="1.1" fill="#FEF3C7" opacity="0.85"/>
+    <circle cx="19" cy="21" r="1.1" fill="#FEF3C7" opacity="0.85"/>
+    <circle cx="22" cy="19" r="1" fill="#FEF3C7" opacity="0.8"/>
+  </g>
+
+  <!-- Tiny wildflowers & grass tufts -->
+  <circle cx="62" cy="148" r="2.4" fill="#FEF08A"/>
+  <circle cx="70" cy="154" r="1.8" fill="#FFFFFF"/>
+  <circle cx="116" cy="166" r="2.2" fill="#FDE68A"/>
+  <circle cx="174" cy="148" r="2.2" fill="#FFFFFF"/>
+  <circle cx="164" cy="158" r="2" fill="#FBCFE8"/>
+  <!-- Floating warm firefly / light motes -->
+  <circle cx="136" cy="72" r="2" fill="#FEF08A" opacity="0.85"/>
+  <circle cx="160" cy="86" r="1.6" fill="#A7F3D0" opacity="0.8"/>
+  <circle cx="52" cy="108" r="1.8" fill="#FEF08A" opacity="0.75"/>
+</svg>
