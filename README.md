@@ -65,6 +65,6 @@ Undergraduate student in **Computer Science** at **Kasetsart University (Kamphae
 
 ## Contact
 
-- **Email:** [Apichai.kra@ku.th](mailto:Apichai.kra@ku.th)
+- **Email:** [Apichai.krai@gmail.com](mailto:Apichai.krai@gmail.com)
 - **Web Portfolio:** [https://apichaikraiplong.github.io/](https://apichaikraiplong.github.io/)
 - **GitHub:** [https://github.com/Apichaikraiplong](https://github.com/Apichaikraiplong)
